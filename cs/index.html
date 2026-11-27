@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Bezplatná beta 0.13</span>
+            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 a&nbsp;macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Rozdělit</span></p>
             <h3><span data-i18n="splitTitle">Jeden list → soubor pro každou hodnotu</span></h3>
             <p><span data-i18n="splitBody">Vyberte sloupec, například „Oddělení“. RoWeave vytvoří jeden sešit pro každé oddělení a&nbsp;zachová řádky záhlaví, šířku sloupců, formáty čísel i&nbsp;barvy výplně a&nbsp;písma. Pokud vyberete více sloupců, první z&nbsp;nich určí podsložky.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">K&nbsp;dispozici je i&nbsp;režim „Každý list jako samostatný soubor“ (v&nbsp;něm lze zachovat podporované vzorce uvnitř listu) a&nbsp;režim „Rozdělit po částech“ pro velmi velké sešity. Hotové soubory můžete rovnou zabalit do&nbsp;ZIP nebo zamknout hesly: jedním pro všechny, nebo vlastním pro každý, se seznamem hesel v&nbsp;samostatném souboru.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">Můžete také uložit každý list do samostatného souboru nebo použít režim „Rozdělit po částech“ pro velmi velké sešity. V&nbsp;RoWeave 0.14 pro Mac je v&nbsp;režimu „Podle hodnot sloupce“ ve výchozím nastavení zapnutá volba „Zachovat vzorce“. Hotové soubory můžete rovnou zabalit do&nbsp;ZIP nebo zamknout hesly: jedním pro všechny, nebo vlastním pro každý, se seznamem hesel v&nbsp;samostatném souboru.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Zámek listu a&nbsp;upravitelné buňky</span></li>
                 <li><span data-i18n="keepExp2">Rozevírací seznamy a&nbsp;ověření dat</span></li>
-                <li><span data-i18n="keepExp3">Podmíněné formátování</span></li>
+                <li><span data-i18n="keepExp3">Podmíněné formátování (verze 0.14 pro Mac zachová barvy výplně z&nbsp;podporovaných pravidel)</span></li>
               </ul>
             </div>
 
@@ -379,8 +379,8 @@
 
           <div class="spec-notes">
             <div class="spec-note">
-              <h4><span data-i18n="formulasTitle">Vzorce</span></h4>
-              <p><span data-i18n="formulasBody">Vzorce se obvykle nahradí hodnotami uloženými v&nbsp;sešitu. V&nbsp;režimu „Každý list jako samostatný soubor“ můžete zachovat podporované vzorce, které odkazují jen na&nbsp;vlastní list. Omezení program ukáže před spuštěním.</span></p>
+              <h4><span data-i18n="formulasTitle">Vzorce při rozdělování</span></h4>
+              <p><span data-i18n="formulasBody">Při rozdělování podle listů můžete zachovat podporované vzorce, které odkazují jen na svůj list. Při rozdělování podle hodnot sloupce zachová RoWeave 0.14 pro Mac podporované vzorce, které odkazují jen na vlastní řádek, řádek záhlaví nebo řádky nad tabulkou, například =I4*J4. U&nbsp;součtů celého sloupce a&nbsp;vzorců s&nbsp;odkazy na řádky v&nbsp;jiných výstupních souborech, jiné listy či sešity, pojmenované oblasti nebo excelové tabulky přenese RoWeave hodnoty uložené ve zdrojovém sešitu. Totéž platí pro maticové vzorce a&nbsp;vzorce s&nbsp;funkcí NEPŘÍMÝ.ODKAZ nebo POSUN. Omezení program ukáže před rozdělením.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Starší a&nbsp;binární soubory ve&nbsp;funkci Rozdělit</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Zachová se formátování a&nbsp;vzorce?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Rozdělit zachová písma, výplně, ohraničení, šířky sloupců a&nbsp;formáty čísel. Vzorce se obvykle nahradí hodnotami uloženými v&nbsp;sešitu. V&nbsp;režimu „Každý list jako samostatný soubor“ můžete zachovat podporované vzorce, které odkazují jen na&nbsp;vlastní list; omezení program ukáže před spuštěním. Sloučit také zapisuje hodnoty a&nbsp;formátování zachová, když jsou všechny zdroje sešity XLSX nebo XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co se zachová a&nbsp;co ne</span></a></p>
+              <p><span data-i18n="faq3Body">Rozdělit zachová písma, výplně, ohraničení, šířky sloupců a&nbsp;formáty čísel. Při rozdělování podle listů lze zachovat podporované vzorce, které odkazují jen na svůj list. V&nbsp;RoWeave 0.14 pro Mac můžete při rozdělování podle sloupce zachovat podporované vzorce s&nbsp;odkazy v&nbsp;rámci vlastního řádku. U&nbsp;ostatních vzorců se přenesou hodnoty ze zdrojového sešitu. Omezení program ukáže před rozdělením. Sloučit přenese uložené hodnoty vzorců. Formátování zachová, pokud jsou všechny zdroje sešity XLSX nebo XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co se zachová a&nbsp;co ne</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Bezplatná beta 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave pro Windows a&nbsp;Mac</span></h2>
             </div>
           </div>

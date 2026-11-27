@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Kostenlose Beta 0.13</span>
+            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 und macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Aufteilen</span></p>
             <h3><span data-i18n="splitTitle">Ein Blatt → eine Datei pro Wert</span></h3>
             <p><span data-i18n="splitBody">Wähle eine Spalte, etwa „Abteilung“. RoWeave erstellt für jede Abteilung eine eigene Arbeitsmappe. Kopfzeilen, Spaltenbreiten, Zahlenformate sowie Füll- und Schriftfarben bleiben erhalten. Wählst du mehrere Spalten, bestimmt die erste die Unterordner.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">Außerdem gibt es den Modus „Jedes Blatt als eigene Datei“ (unterstützte Formeln innerhalb eines Blatts lassen sich dabei beibehalten) und den Modus „Stückweise aufteilen“ für sehr große Arbeitsmappen. Die fertigen Dateien lassen sich direkt in ein ZIP packen oder mit Passwörtern schützen: eines für alle oder ein eigenes für jede Datei, mit der Passwortliste in einer separaten Datei.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">Du kannst auch jedes Blatt als eigene Datei speichern oder sehr große Arbeitsmappen „Stückweise aufteilen“. In RoWeave 0.14 für Mac ist „Formeln beibehalten“ im Modus „Nach Spaltenwerten“ standardmäßig aktiviert. Die fertigen Dateien lassen sich direkt in ein ZIP packen oder mit Passwörtern schützen: eines für alle oder ein eigenes für jede Datei, mit der Passwortliste in einer separaten Datei.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Blattschutz und bearbeitbare Zellen</span></li>
                 <li><span data-i18n="keepExp2">Dropdown-Listen und Datenüberprüfung</span></li>
-                <li><span data-i18n="keepExp3">Bedingte Formatierung</span></li>
+                <li><span data-i18n="keepExp3">Bedingte Formatierung (0.14 für Mac übernimmt Füllfarben aus unterstützten Regeln)</span></li>
               </ul>
             </div>
 
@@ -379,8 +379,8 @@
 
           <div class="spec-notes">
             <div class="spec-note">
-              <h4><span data-i18n="formulasTitle">Formeln</span></h4>
-              <p><span data-i18n="formulasBody">Formeln werden in der Regel durch die Werte ersetzt, die in der Arbeitsmappe gespeichert sind. Im Modus „Jedes Blatt als eigene Datei“ kannst du unterstützte Formeln behalten, die sich nur auf ihr eigenes Blatt beziehen. Die Einschränkungen zeigt die App vor dem Start an.</span></p>
+              <h4><span data-i18n="formulasTitle">Formeln beim Aufteilen</span></h4>
+              <p><span data-i18n="formulasBody">Beim Aufteilen nach Blättern lassen sich unterstützte Formeln beibehalten, die sich nur auf das eigene Blatt beziehen. Beim Aufteilen nach Spaltenwerten bleiben in RoWeave 0.14 für Mac unterstützte Formeln funktionsfähig, die nur auf die eigene Zeile, die Kopfzeile oder Zeilen oberhalb der Tabelle zugreifen, etwa =I4*J4. Bei Summen über eine ganze Spalte und Formeln mit Bezügen auf Zeilen in anderen Ergebnisdateien, andere Blätter oder Arbeitsmappen, benannte Bereiche oder Excel-Tabellen übernimmt RoWeave die in der Quelldatei gespeicherten Werte. Das gilt auch für Matrixformeln und Formeln mit INDIREKT oder VERSCHIEBEN. Die App zeigt die Einschränkungen vor dem Start an.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Alte und binäre Dateien beim Aufteilen</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Bleiben Formatierung und Formeln erhalten?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Beim Aufteilen bleiben Schriftarten, Füllfarben, Rahmen, Spaltenbreiten und Zahlenformate erhalten. Formeln werden in der Regel durch die Werte ersetzt, die in der Arbeitsmappe gespeichert sind. Im Modus „Jedes Blatt als eigene Datei“ kannst du unterstützte Formeln behalten, die sich nur auf ihr eigenes Blatt beziehen; die Einschränkungen zeigt die App vor dem Start an. Auch beim Kombinieren werden Werte geschrieben; die Formatierung bleibt erhalten, wenn alle Quellen XLSX- oder XLSM-Arbeitsmappen sind.</span> <a href="#keep"><span data-i18n="faq3Link">Was übernommen wird und was nicht</span></a></p>
+              <p><span data-i18n="faq3Body">Beim Aufteilen bleiben Schriftarten, Füllfarben, Rahmen, Spaltenbreiten und Zahlenformate erhalten. Beim Aufteilen nach Blättern bleiben unterstützte Formeln mit Bezügen nur innerhalb des eigenen Blatts erhalten. In RoWeave 0.14 für Mac bleiben beim Aufteilen nach Spaltenwerten unterstützte Formeln innerhalb der eigenen Zeile erhalten. Bei anderen Formeln übernimmt die App die in der Quelldatei gespeicherten Werte. Die Einschränkungen siehst du vor dem Start. Beim Kombinieren werden die gespeicherten Werte der Formeln übernommen. Die Formatierung bleibt erhalten, wenn alle Quellen XLSX- oder XLSM-Arbeitsmappen sind.</span> <a href="#keep"><span data-i18n="faq3Link">Was übernommen wird und was nicht</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Kostenlose Beta 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave für Windows und Mac</span></h2>
             </div>
           </div>
