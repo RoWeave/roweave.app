@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">Beta · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 y macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Dividir</span></p>
             <h3><span data-i18n="splitTitle">Una hoja → un archivo por valor</span></h3>
             <p><span data-i18n="splitBody">Elige una columna, por ejemplo «Departamento». RoWeave crea un libro por departamento y conserva las filas de encabezado, el ancho de las columnas, los formatos de número y los colores de relleno y de fuente. Si eliges varias columnas, la primera define las subcarpetas.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">También puedes guardar cada hoja en su propio archivo o usar «Dividir por partes» para libros muy grandes. En RoWeave 0.14 para Mac, «Conservar fórmulas» está activado de forma predeterminada en el modo «Por valores de columna». Los archivos generados pueden ir directamente a un ZIP o protegerse con contraseña: una para todos o una distinta para cada uno, con la lista de contraseñas en un archivo aparte.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">También puedes guardar cada hoja en su propio archivo o usar «Dividir por partes» para libros muy grandes. En el modo «Por valores de columna», «Conservar fórmulas» está activado de forma predeterminada. Los archivos generados pueden ir directamente a un ZIP o protegerse con contraseña: una para todos o una distinta para cada uno, con la lista de contraseñas en un archivo aparte.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="Dividir en archivos por columna" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Sí, directo a archivos con vista previa</span></td>
                 <td data-label="Unir archivos en uno" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Sí, con verificación de encabezados</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Sí (Apple Silicon)</span></td>
-                <td data-label="Requisitos y límites" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Aplicación independiente para Windows y Mac; no necesita Excel, gratis en la beta 0.13</span></td>
+                <td data-label="Requisitos y límites" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Aplicación independiente para Windows y Mac; no necesita Excel, gratis en la beta 0.15</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Protección de hojas y celdas editables</span></li>
                 <li><span data-i18n="keepExp2">Listas desplegables y validación de datos</span></li>
-                <li><span data-i18n="keepExp3">Formato condicional (la versión 0.14 para Mac conserva el color de relleno de las reglas compatibles)</span></li>
+                <li><span data-i18n="keepExp3">Formato condicional (conserva el color de relleno de las reglas compatibles)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Fórmulas al dividir</span></h4>
-              <p><span data-i18n="formulasBody">Al dividir por hojas, puedes conservar las fórmulas compatibles que solo hacen referencia a su propia hoja. Al dividir por valores de columna, RoWeave 0.14 para Mac conserva las fórmulas compatibles que solo hacen referencia a su propia fila, a la fila de encabezado o a filas situadas encima de la tabla, como =I4*J4. Para los totales de una columna completa y las fórmulas que hacen referencia a filas que van a otros archivos de salida, a otras hojas o libros, a rangos con nombre o a tablas de Excel, RoWeave copia los valores guardados en el libro de origen. Lo mismo ocurre con las fórmulas matriciales y las que usan INDIRECTO o DESREF. La aplicación muestra las limitaciones antes de dividir.</span></p>
+              <p><span data-i18n="formulasBody">Al dividir por hojas, puedes conservar las fórmulas compatibles que solo hacen referencia a su propia hoja. Al dividir por valores de columna, RoWeave conserva las fórmulas compatibles que solo hacen referencia a su propia fila, a la fila de encabezado o a filas situadas encima de la tabla, como =I4*J4, y recalcula los totales de columna compatibles para cada archivo de salida (llevar la fila inferior de totales es opcional). Para las fórmulas que hacen referencia a filas que van a otros archivos de salida, a otras hojas o libros, a rangos con nombre o a tablas de Excel, RoWeave copia los valores guardados en el libro de origen. Lo mismo ocurre con las fórmulas matriciales y las que usan INDIRECTO o DESREF. La aplicación muestra las limitaciones antes de dividir.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Archivos antiguos y binarios en Dividir</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">¿Se conservan el formato y las fórmulas?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Dividir conserva fuentes, rellenos, bordes, ancho de columnas y formatos de número. Al dividir por hojas, puedes conservar las fórmulas compatibles que solo hacen referencia a su propia hoja. En RoWeave 0.14 para Mac, al dividir por columna puedes conservar las fórmulas compatibles de una misma fila. Para las demás, Dividir copia los valores guardados en el libro de origen. La aplicación muestra las limitaciones antes de dividir. Combinar copia los valores guardados de las fórmulas y conserva el formato cuando todas las fuentes son libros XLSX o XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Qué se conserva y qué no</span></a></p>
+              <p><span data-i18n="faq3Body">Dividir conserva fuentes, rellenos, bordes, ancho de columnas y formatos de número. Al dividir por hojas, puedes conservar las fórmulas compatibles que solo hacen referencia a su propia hoja. Al dividir por columna se conservan las fórmulas compatibles de cada fila y se recalculan los totales de columna para cada archivo. Para las demás, Dividir copia los valores guardados en el libro de origen. La aplicación muestra las limitaciones antes de dividir. Combinar copia los valores guardados de las fórmulas y conserva el formato cuando todas las fuentes son libros XLSX o XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Qué se conserva y qué no</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave para Windows y Mac</span></h2>
             </div>
           </div>

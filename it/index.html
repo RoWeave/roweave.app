@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">Beta · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 e macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Dividi</span></p>
             <h3><span data-i18n="splitTitle">Un foglio → un file per ogni valore</span></h3>
             <p><span data-i18n="splitBody">Scegli una colonna, per esempio “Reparto”. RoWeave crea una cartella di lavoro per reparto, mantenendo le righe di intestazione, le larghezze delle colonne, i formati numerici e i colori di riempimento e dei caratteri. Se scegli più colonne, la prima definisce le sottocartelle.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">Puoi anche salvare ogni foglio in un file separato o usare “Dividi a parti” per le cartelle di lavoro molto grandi. In RoWeave 0.14 per Mac, l’opzione “Mantieni le formule” è attiva per impostazione predefinita nella modalità “Per valori di una colonna”. I file creati possono finire subito in uno ZIP o essere protetti da password: una per tutti o una diversa per ciascuno, con l’elenco delle password in un file a parte.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">Puoi anche salvare ogni foglio in un file separato o usare “Dividi a parti” per le cartelle di lavoro molto grandi. Nella modalità “Per valori di una colonna”, l’opzione “Mantieni le formule” è attiva per impostazione predefinita. I file creati possono finire subito in uno ZIP o essere protetti da password: una per tutti o una diversa per ciascuno, con l’elenco delle password in un file a parte.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="Dividere in file per colonna" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Sì, direttamente in file, con anteprima</span></td>
                 <td data-label="Unire più file in uno" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Sì, con controllo delle intestazioni</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Sì (Apple Silicon)</span></td>
-                <td data-label="Requisiti e limiti" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">App autonoma per Windows e Mac; Excel non serve, gratuita nella beta 0.13</span></td>
+                <td data-label="Requisiti e limiti" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">App autonoma per Windows e Mac; Excel non serve, gratuita nella beta 0.15</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Protezione del foglio e celle modificabili</span></li>
                 <li><span data-i18n="keepExp2">Elenchi a discesa e convalida dati</span></li>
-                <li><span data-i18n="keepExp3">Formattazione condizionale (la versione 0.14 per Mac mantiene il colore di riempimento delle regole supportate)</span></li>
+                <li><span data-i18n="keepExp3">Formattazione condizionale (mantiene il colore di riempimento delle regole supportate)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Formule nella divisione</span></h4>
-              <p><span data-i18n="formulasBody">Quando dividi per fogli, puoi mantenere le formule supportate che fanno riferimento solo al proprio foglio. Quando dividi per valori di una colonna, RoWeave 0.14 per Mac mantiene le formule supportate che fanno riferimento solo alla propria riga, alla riga di intestazione o alle righe sopra la tabella, come =I4*J4. Per i totali di un’intera colonna e le formule che fanno riferimento a righe in altri file di output, altri fogli o cartelle di lavoro, intervalli denominati o tabelle di Excel, RoWeave copia i valori salvati nella cartella di lavoro di origine. Lo stesso vale per le formule matriciali e per quelle che usano INDIRETTO o SCARTO. L’app mostra i limiti prima della divisione.</span></p>
+              <p><span data-i18n="formulasBody">Quando dividi per fogli, puoi mantenere le formule supportate che fanno riferimento solo al proprio foglio. Quando dividi per valori di una colonna, RoWeave mantiene le formule supportate che fanno riferimento solo alla propria riga, alla riga di intestazione o alle righe sopra la tabella, come =I4*J4, e ricalcola i totali di colonna supportati per ogni file di output (portare la riga “Totale” in fondo è facoltativo). Per le formule che fanno riferimento a righe in altri file di output, altri fogli o cartelle di lavoro, intervalli denominati o tabelle di Excel, RoWeave copia i valori salvati nella cartella di lavoro di origine. Lo stesso vale per le formule matriciali e per quelle che usano INDIRETTO o SCARTO. L’app mostra i limiti prima della divisione.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">File vecchi e binari in Dividi</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Formattazione e formule vengono mantenute?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Dividi mantiene caratteri, riempimenti, bordi, larghezze delle colonne e formati numerici. Dividendo per fogli puoi mantenere le formule supportate che si riferiscono solo al proprio foglio. In RoWeave 0.14 per Mac, dividendo per colonna puoi mantenere le formule supportate che si riferiscono solo alla propria riga. Per le altre formule, Dividi copia i valori salvati nella cartella di lavoro di origine. I limiti sono visibili prima della divisione. Combina copia i valori salvati delle formule e mantiene la formattazione quando tutte le origini sono cartelle di lavoro XLSX o XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Cosa viene mantenuto e cosa no</span></a></p>
+              <p><span data-i18n="faq3Body">Dividi mantiene caratteri, riempimenti, bordi, larghezze delle colonne e formati numerici. Dividendo per fogli puoi mantenere le formule supportate che si riferiscono solo al proprio foglio. Dividendo per colonna vengono mantenute le formule supportate della propria riga e i totali di colonna vengono ricalcolati per ogni file. Per le altre formule, Dividi copia i valori salvati nella cartella di lavoro di origine. I limiti sono visibili prima della divisione. Combina copia i valori salvati delle formule e mantiene la formattazione quando tutte le origini sono cartelle di lavoro XLSX o XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Cosa viene mantenuto e cosa no</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave per Windows e Mac</span></h2>
             </div>
           </div>

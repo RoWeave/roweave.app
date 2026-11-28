@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">测试版 · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 和 macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">拆分</span></p>
             <h3><span data-i18n="splitTitle">一张表 → 每个值一个文件</span></h3>
             <p><span data-i18n="splitBody">选择一列，比如“部门”。RoWeave 为每个部门创建一个工作簿，表头行、列宽、数字格式以及填充色和字体颜色都与原表一致。如果选择多列，会按第一列把文件放进子文件夹。</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">可以将每个工作表单独保存为一个文件，或用“分段拆分”处理特别大的工作簿。在 RoWeave 0.14 Mac 版中，“按列值”模式默认开启“保留公式”。生成的文件可以直接打包成 ZIP，或加上密码：所有文件共用一个密码，或每个文件各用一个，密码列表会保存到单独的文件中。</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">可以将每个工作表单独保存为一个文件，或用“分段拆分”处理特别大的工作簿。在“按列值”模式下默认开启“保留公式”。生成的文件可以直接打包成 ZIP，或加上密码：所有文件共用一个密码，或每个文件各用一个，密码列表会保存到单独的文件中。</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="按列拆分为多个文件" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">支持，可预览，直接生成文件</span></td>
                 <td data-label="合并为一个文件" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">支持，并核对表头</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">支持（Apple Silicon）</span></td>
-                <td data-label="所需条件与限制" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">适用于 Windows 和 Mac 的独立应用；无需 Excel，0.13 测试版免费</span></td>
+                <td data-label="所需条件与限制" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">适用于 Windows 和 Mac 的独立应用；无需 Excel，0.15 测试版免费</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">工作表保护和可编辑单元格</span></li>
                 <li><span data-i18n="keepExp2">下拉列表和数据验证</span></li>
-                <li><span data-i18n="keepExp3">条件格式（0.14 Mac 版保留受支持规则中的填充颜色）</span></li>
+                <li><span data-i18n="keepExp3">条件格式（保留受支持规则中的填充颜色）</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">拆分时保留公式</span></h4>
-              <p><span data-i18n="formulasBody">按工作表拆分时，可保留只引用本工作表的受支持公式。按列值拆分时，RoWeave 0.14 Mac 版可以保留仅引用公式所在行、表头行或表格上方各行的受支持公式，例如 =I4*J4。整列汇总，以及引用其他结果文件中的行、其他工作表或工作簿、命名区域或 Excel 表格的公式，会改用源工作簿中保存的值。数组公式和使用 INDIRECT 或 OFFSET 的公式也是如此。应用会在拆分前显示相关限制。</span></p>
+              <p><span data-i18n="formulasBody">按工作表拆分时，可保留只引用本工作表的受支持公式。按列值拆分时，RoWeave 可以保留仅引用公式所在行、表头行或表格上方各行的受支持公式（例如 =I4*J4），并为每个结果文件重新计算受支持的列汇总（是否保留底部“合计”行可选）。引用其他结果文件中的行、其他工作表或工作簿、命名区域或 Excel 表格的公式，会改用源工作簿中保存的值。数组公式和使用 INDIRECT 或 OFFSET 的公式也是如此。应用会在拆分前显示相关限制。</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">拆分旧版和二进制文件</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">格式和公式会保留吗？</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">拆分会保留字体、填充、边框、列宽和数字格式。按工作表拆分时，可以保留只引用本工作表的受支持公式。在 RoWeave 0.14 Mac 版中，按列拆分时可以保留仅引用本行的受支持公式。其余公式会改用源工作簿中保存的值，相关限制会在拆分前显示。合并时写入公式的保存值。如果所有来源都是 XLSX 或 XLSM 工作簿，还会保留格式。</span> <a href="#keep"><span data-i18n="faq3Link">哪些会保留，哪些不会</span></a></p>
+              <p><span data-i18n="faq3Body">拆分会保留字体、填充、边框、列宽和数字格式。按工作表拆分时，可以保留只引用本工作表的受支持公式。按列拆分时，会保留仅引用本行的受支持公式，并为每个结果文件重新计算列汇总。其余公式会改用源工作簿中保存的值，相关限制会在拆分前显示。合并时写入公式的保存值。如果所有来源都是 XLSX 或 XLSM 工作簿，还会保留格式。</span> <a href="#keep"><span data-i18n="faq3Link">哪些会保留，哪些不会</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">测试版 · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave Windows 版和 Mac 版</span></h2>
             </div>
           </div>

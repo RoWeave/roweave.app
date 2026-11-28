@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">ベータ · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">ベータ · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 と macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">分割</span></p>
             <h3><span data-i18n="splitTitle">1つの表 → 値ごとのファイル</span></h3>
             <p><span data-i18n="splitBody">「部署」などの列を選びます。RoWeaveが部署ごとにブックを作成し、見出し行、列幅、数値の表示形式、塗りつぶしと文字の色をそのまま引き継ぎます。複数の列を選ぶと、最初の列でサブフォルダーに振り分けます。</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">シートごとに別ファイルとして保存することも、非常に大きなブックを「分割読み込みで分ける」モードで処理することもできます。Mac 版 RoWeave 0.14 では、「列の値ごと」モードの「数式を保持」が既定でオンになっています。作成したファイルはそのまま ZIP にまとめたり、パスワードをかけたりできます。パスワードは全ファイル共通でも、ファイルごとに別々でも設定でき、一覧は別ファイルに保存されます。</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">シートごとに別ファイルとして保存することも、非常に大きなブックを「分割読み込みで分ける」モードで処理することもできます。「列の値ごと」モードでは「数式を保持」が既定でオンになっています。作成したファイルはそのまま ZIP にまとめたり、パスワードをかけたりできます。パスワードは全ファイル共通でも、ファイルごとに別々でも設定でき、一覧は別ファイルに保存されます。</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="列ごとにファイルへ分割" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">対応（プレビュー付きで直接ファイルへ）</span></td>
                 <td data-label="ファイルを1つに結合" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">対応（見出しを照合）</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">対応（Apple Silicon）</span></td>
-                <td data-label="必要なものと制限" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Windows と Mac 用の独立したアプリ。Excel は不要で、ベータ版 0.13 は無料です</span></td>
+                <td data-label="必要なものと制限" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Windows と Mac 用の独立したアプリ。Excel は不要で、ベータ版 0.15 は無料です</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">シートの保護と編集可能なセル</span></li>
                 <li><span data-i18n="keepExp2">ドロップダウンリストとデータの入力規則</span></li>
-                <li><span data-i18n="keepExp3">条件付き書式（Mac 版 0.14 では対応ルールの塗りつぶし色を保持）</span></li>
+                <li><span data-i18n="keepExp3">条件付き書式（対応ルールの塗りつぶし色を保持）</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">分割時に保持できる数式</span></h4>
-              <p><span data-i18n="formulasBody">シートごとに分割するときは、そのシート内だけを参照する対応数式を保持できます。Mac 版 RoWeave 0.14 で列の値ごとに分割すると、数式がある行、見出し行、表より上の行だけを参照する対応数式は、引き続き機能します。たとえば =I4*J4 のような数式です。列全体の集計や、別の出力ファイルに入る行、別のシートやブック、名前付き範囲、Excel テーブルを参照する数式には、元のブックに保存された値が使われます。配列数式や INDIRECT、OFFSET を使う数式も同様です。制限は分割前に表示されます。</span></p>
+              <p><span data-i18n="formulasBody">シートごとに分割するときは、そのシート内だけを参照する対応数式を保持できます。列の値ごとに分割すると、数式がある行、見出し行、表より上の行だけを参照する対応数式（例: =I4*J4）は引き続き機能し、対応する列の合計も出力ファイルごとに再計算されます（表の下の「合計」行を引き継ぐかどうかは選択可能）。別の出力ファイルに入る行、別のシートやブック、名前付き範囲、Excel テーブルを参照する数式には、元のブックに保存された値が使われます。配列数式や INDIRECT、OFFSET を使う数式も同様です。制限は分割前に表示されます。</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">分割での旧形式・バイナリ形式のファイル</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">書式や数式は残りますか？</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">分割では、フォント、塗りつぶし、罫線、列幅、数値の表示形式を引き継ぎます。シートごとに分割する場合は、そのシート内だけを参照する対応数式を保持できます。Mac 版 RoWeave 0.14 で列の値ごとに分割する場合は、自分の行だけを参照する対応数式を保持できます。それ以外の数式は、元のブックに保存された値になります。制限は分割前に表示されます。結合では数式の保存済みの値を書き込みます。すべての元ファイルが XLSX または XLSM のブックであれば、書式も引き継ぎます。</span> <a href="#keep"><span data-i18n="faq3Link">引き継がれるもの・引き継がれないもの</span></a></p>
+              <p><span data-i18n="faq3Body">分割では、フォント、塗りつぶし、罫線、列幅、数値の表示形式を引き継ぎます。シートごとに分割する場合は、そのシート内だけを参照する対応数式を保持できます。列の値ごとに分割する場合は、自分の行だけを参照する対応数式を保持し、列の合計もファイルごとに再計算します。それ以外の数式は、元のブックに保存された値になります。制限は分割前に表示されます。結合では数式の保存済みの値を書き込みます。すべての元ファイルが XLSX または XLSM のブックであれば、書式も引き継ぎます。</span> <a href="#keep"><span data-i18n="faq3Link">引き継がれるもの・引き継がれないもの</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">ベータ · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">ベータ · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave Windows版・Mac版</span></h2>
             </div>
           </div>

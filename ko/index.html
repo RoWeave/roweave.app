@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">베타 · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">베타 · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 및 macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">분할</span></p>
             <h3><span data-i18n="splitTitle">시트 하나 → 값마다 파일 하나</span></h3>
             <p><span data-i18n="splitBody">‘부서’ 같은 열을 선택하세요. RoWeave가 부서마다 통합 문서를 하나씩 만들고 머리글 행, 열 너비, 숫자 서식, 채우기 색과 글꼴 색을 그대로 유지합니다. 열을 여러 개 선택하면 첫 번째 열을 기준으로 하위 폴더에 나눠 담습니다.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">시트마다 별도 파일로 저장하거나, 매우 큰 통합 문서에 ‘부분씩 분할’ 모드를 사용할 수도 있습니다. Mac용 RoWeave 0.14에서는 ‘열 값 기준’ 모드의 ‘수식 유지’가 기본으로 켜져 있습니다. 만든 파일은 바로 ZIP으로 묶거나 암호를 걸 수 있습니다. 모든 파일에 같은 암호를 걸거나 파일마다 다른 암호를 걸 수 있으며, 암호 목록은 별도 파일에 저장됩니다.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">시트마다 별도 파일로 저장하거나, 매우 큰 통합 문서에 ‘부분씩 분할’ 모드를 사용할 수도 있습니다. ‘열 값 기준’ 모드에서는 ‘수식 유지’가 기본으로 켜져 있습니다. 만든 파일은 바로 ZIP으로 묶거나 암호를 걸 수 있습니다. 모든 파일에 같은 암호를 걸거나 파일마다 다른 암호를 걸 수 있으며, 암호 목록은 별도 파일에 저장됩니다.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="열 기준으로 파일 분할" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">예, 미리보기 후 바로 파일로</span></td>
                 <td data-label="파일을 하나로 병합" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">예, 머리글 확인 포함</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">예(Apple Silicon)</span></td>
-                <td data-label="필요한 것과 제한" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Windows와 Mac용 독립 앱입니다. Excel이 필요 없고, 베타 0.13은 무료입니다</span></td>
+                <td data-label="필요한 것과 제한" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Windows와 Mac용 독립 앱입니다. Excel이 필요 없고, 베타 0.15은 무료입니다</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">시트 보호와 편집 가능한 셀</span></li>
                 <li><span data-i18n="keepExp2">드롭다운 목록과 데이터 유효성 검사</span></li>
-                <li><span data-i18n="keepExp3">조건부 서식(Mac용 0.14에서는 지원되는 규칙의 채우기 색 유지)</span></li>
+                <li><span data-i18n="keepExp3">조건부 서식(지원되는 규칙의 채우기 색 유지)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">분할 시 수식 유지</span></h4>
-              <p><span data-i18n="formulasBody">시트별로 분할할 때는 해당 시트만 참조하는 지원 수식을 유지할 수 있습니다. Mac용 RoWeave 0.14에서 열 값 기준으로 분할할 때, 수식이 있는 행이나 머리글 행, 표 위의 행만 참조하는 지원 수식은 계속 작동합니다. 예를 들어 =I4*J4 같은 수식을 유지할 수 있습니다. 열 전체를 합산하는 수식이나 다른 결과 파일에 들어간 행, 다른 시트나 통합 문서, 이름이 지정된 범위 또는 Excel 표를 참조하는 수식은 원본 통합 문서에 저장된 값으로 기록됩니다. 배열 수식과 INDIRECT 또는 OFFSET을 사용하는 수식도 마찬가지입니다. 제한 사항은 분할 전에 앱에 표시됩니다.</span></p>
+              <p><span data-i18n="formulasBody">시트별로 분할할 때는 해당 시트만 참조하는 지원 수식을 유지할 수 있습니다. 열 값 기준으로 분할할 때는 수식이 있는 행이나 머리글 행, 표 위의 행만 참조하는 지원 수식(예: =I4*J4)이 계속 작동하며, 지원되는 열 합계도 각 결과 파일에 맞게 다시 계산됩니다(하단 ‘합계’ 행 포함 여부는 선택 가능). 다른 결과 파일에 들어간 행, 다른 시트나 통합 문서, 이름이 지정된 범위 또는 Excel 표를 참조하는 수식은 원본 통합 문서에 저장된 값으로 기록됩니다. 배열 수식과 INDIRECT 또는 OFFSET을 사용하는 수식도 마찬가지입니다. 제한 사항은 분할 전에 앱에 표시됩니다.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">분할할 때 이전 형식과 바이너리 파일</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">서식과 수식은 유지되나요?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">분할은 글꼴, 채우기, 테두리, 열 너비, 숫자 서식을 그대로 옮깁니다. 시트별로 분할할 때는 해당 시트만 참조하는 지원 수식을 유지할 수 있습니다. Mac용 RoWeave 0.14에서 열 값 기준으로 분할할 때는 같은 행 안에서만 참조하는 지원 수식을 유지할 수 있습니다. 나머지 수식은 원본 통합 문서에 저장된 값으로 기록되며, 제한 사항은 분할 전에 표시됩니다. 병합은 수식의 저장된 값을 기록합니다. 원본이 모두 XLSX 또는 XLSM 통합 문서이면 서식도 유지합니다.</span> <a href="#keep"><span data-i18n="faq3Link">유지되는 것과 유지되지 않는 것</span></a></p>
+              <p><span data-i18n="faq3Body">분할은 글꼴, 채우기, 테두리, 열 너비, 숫자 서식을 그대로 옮깁니다. 시트별로 분할할 때는 해당 시트만 참조하는 지원 수식을 유지할 수 있습니다. 열 값 기준으로 분할할 때는 같은 행 안의 지원 수식을 유지하고 각 파일의 열 합계도 다시 계산합니다. 나머지 수식은 원본 통합 문서에 저장된 값으로 기록되며, 제한 사항은 분할 전에 표시됩니다. 병합은 수식의 저장된 값을 기록합니다. 원본이 모두 XLSX 또는 XLSM 통합 문서이면 서식도 유지합니다.</span> <a href="#keep"><span data-i18n="faq3Link">유지되는 것과 유지되지 않는 것</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">베타 · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">베타 · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">Windows와 Mac용 RoWeave</span></h2>
             </div>
           </div>

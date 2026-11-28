@@ -11,10 +11,10 @@
 
 ## Good to know
 
-- Price: free during the beta (Mac 0.14, Windows 0.13), every feature, no limits, no sign-up, no ads.
+- Price: free during the beta (0.15 for Mac and Windows), every feature, no limits, no sign-up, no ads.
 - Systems: Windows 10 and 11 (64-bit, x64); Macs with Apple Silicon (M1 or later) on macOS 12.3 or later.
 - Formats: opens XLSX, XLSM, XLS, XLSB, CSV, TSV and TXT. Full formatting comes from XLSX/XLSM; from legacy XLS only data, number formats and merged cells; from XLSB only values. Password-protected XLSX, XLSM and XLSB open after entering the password (it is never stored).
-- Not carried over: pivot tables, charts, images and macros. When splitting by sheet, supported formulas that refer only to their own sheet can be kept. RoWeave 0.14 for Mac keeps supported formulas by default when splitting by column values if they refer only to their own row, the header row or rows above the table. Split uses the saved values for other formulas and shows the limits before running. Combine writes the saved values of formulas. When transferring supported conditional formatting rules, 0.14 for Mac preserves their fill colors.
+- Not carried over: pivot tables, charts, images and macros. When splitting by sheet, supported formulas that refer only to their own sheet can be kept. When splitting by column values, RoWeave 0.15 keeps supported formulas by default if they refer only to their own row, the header row or rows above the table, and recalculates supported column totals for each output file (carrying a bottom Total row is optional). Split uses the saved values for other formulas and shows the limits before running. Combine writes the saved values of formulas. When transferring supported conditional formatting rules, RoWeave preserves their fill colors.
 - The source file is never changed; results go to a folder the user chooses.
 - Interface languages: English, Russian, German, French, Spanish, Italian, Dutch, Polish, Czech, Brazilian Portuguese, Vietnamese, Indonesian, Japanese, Korean and Simplified Chinese.
 - Made by one developer. Support: support@roweave.app

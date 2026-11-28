@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">Beta · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 i&nbsp;macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Podziel</span></p>
             <h3><span data-i18n="splitTitle">Jeden arkusz → plik dla każdej wartości</span></h3>
             <p><span data-i18n="splitBody">Wybierz kolumnę, np. „Dział”. RoWeave utworzy osobny skoroszyt dla każdego działu i&nbsp;zachowa wiersze nagłówka, szerokość kolumn, formaty liczb oraz kolory wypełnienia i&nbsp;czcionki. Jeśli wybierzesz kilka kolumn, pierwsza wyznaczy podfoldery.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">Można też zapisać każdy arkusz jako osobny plik lub wybrać tryb „Podziel częściami” dla bardzo dużych skoroszytów. W&nbsp;RoWeave 0.14 na Maca opcja „Zachowaj formuły” jest domyślnie włączona w&nbsp;trybie „Według wartości kolumny”. Gotowe pliki można od&nbsp;razu spakować do&nbsp;ZIP albo zabezpieczyć hasłami: jednym dla wszystkich lub innym dla każdego, z&nbsp;listą haseł zapisaną w&nbsp;oddzielnym pliku.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">Można też zapisać każdy arkusz jako osobny plik lub wybrać tryb „Podziel częściami” dla bardzo dużych skoroszytów. W&nbsp;trybie „Według wartości kolumny” opcja „Zachowaj formuły” jest domyślnie włączona. Gotowe pliki można od&nbsp;razu spakować do&nbsp;ZIP albo zabezpieczyć hasłami: jednym dla wszystkich lub innym dla każdego, z&nbsp;listą haseł zapisaną w&nbsp;oddzielnym pliku.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="Podział według kolumny na&nbsp;pliki" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Tak, od&nbsp;razu do&nbsp;plików, z&nbsp;podglądem</span></td>
                 <td data-label="Łączenie plików w&nbsp;jeden" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Tak, ze&nbsp;sprawdzeniem nagłówków</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Tak (Apple Silicon)</span></td>
-                <td data-label="Wymagania i&nbsp;ograniczenia" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Osobna aplikacja dla Windows i&nbsp;Maca; Excel niepotrzebny, bezpłatna w&nbsp;wersji beta 0.13</span></td>
+                <td data-label="Wymagania i&nbsp;ograniczenia" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Osobna aplikacja dla Windows i&nbsp;Maca; Excel niepotrzebny, bezpłatna w&nbsp;wersji beta 0.15</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Ochrona arkuszy i&nbsp;komórki do edycji</span></li>
                 <li><span data-i18n="keepExp2">Listy rozwijane i&nbsp;sprawdzanie poprawności danych</span></li>
-                <li><span data-i18n="keepExp3">Formatowanie warunkowe (wersja 0.14 na Maca zachowuje kolory wypełnienia z&nbsp;obsługiwanych reguł)</span></li>
+                <li><span data-i18n="keepExp3">Formatowanie warunkowe (zachowuje kolory wypełnienia z&nbsp;obsługiwanych reguł)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Formuły przy dzieleniu</span></h4>
-              <p><span data-i18n="formulasBody">Przy dzieleniu według arkuszy można zachować obsługiwane formuły odwołujące się tylko do własnego arkusza. Przy dzieleniu według wartości kolumny RoWeave 0.14 na Maca zachowuje obsługiwane formuły, które odwołują się tylko do własnego wiersza, wiersza nagłówka lub wierszy nad tabelą, np. =I4*J4. W&nbsp;przypadku sum całych kolumn oraz formuł odwołujących się do wierszy w&nbsp;innych plikach wynikowych, innych arkuszy lub skoroszytów, nazwanych zakresów albo tabel programu Excel RoWeave przenosi wartości zapisane w&nbsp;skoroszycie źródłowym. Dotyczy to także formuł tablicowych i&nbsp;formuł z&nbsp;funkcjami ADR.POŚR lub PRZESUNIĘCIE. Program pokazuje ograniczenia przed rozpoczęciem dzielenia.</span></p>
+              <p><span data-i18n="formulasBody">Przy dzieleniu według arkuszy można zachować obsługiwane formuły odwołujące się tylko do własnego arkusza. Przy dzieleniu według wartości kolumny RoWeave zachowuje obsługiwane formuły, które odwołują się tylko do własnego wiersza, wiersza nagłówka lub wierszy nad tabelą, np. =I4*J4, oraz przelicza obsługiwane sumy kolumn dla każdego pliku wynikowego (przenoszenie dolnego wiersza „Suma” jest opcjonalne). W&nbsp;przypadku formuł odwołujących się do wierszy w&nbsp;innych plikach wynikowych, innych arkuszy lub skoroszytów, nazwanych zakresów albo tabel programu Excel RoWeave przenosi wartości zapisane w&nbsp;skoroszycie źródłowym. Dotyczy to także formuł tablicowych i&nbsp;formuł z&nbsp;funkcjami ADR.POŚR lub PRZESUNIĘCIE. Program pokazuje ograniczenia przed rozpoczęciem dzielenia.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Stare i&nbsp;binarne pliki w&nbsp;funkcji „Podziel”</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Czy formatowanie i&nbsp;formuły zostaną zachowane?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Funkcja „Podziel” przenosi czcionki, wypełnienia, obramowania, szerokość kolumn i&nbsp;formaty liczb. Przy dzieleniu według arkuszy można zachować obsługiwane formuły odwołujące się tylko do własnego arkusza. W&nbsp;RoWeave 0.14 na Maca przy dzieleniu według kolumny można zachować obsługiwane formuły odwołujące się do własnego wiersza. Dla pozostałych formuł funkcja „Podziel” przepisuje wartości ze skoroszytu źródłowego. Ograniczenia widać przed uruchomieniem. Funkcja „Połącz” przenosi zapisane wartości formuł. Formatowanie zachowuje, gdy wszystkie źródła są skoroszytami XLSX lub XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co jest zachowywane, a&nbsp;co nie</span></a></p>
+              <p><span data-i18n="faq3Body">Funkcja „Podziel” przenosi czcionki, wypełnienia, obramowania, szerokość kolumn i&nbsp;formaty liczb. Przy dzieleniu według arkuszy można zachować obsługiwane formuły odwołujące się tylko do własnego arkusza. Przy dzieleniu według kolumny zachowywane są obsługiwane formuły własnego wiersza, a&nbsp;sumy kolumn są przeliczane dla każdego pliku wynikowego. Dla pozostałych formuł funkcja „Podziel” przepisuje wartości ze skoroszytu źródłowego. Ograniczenia widać przed uruchomieniem. Funkcja „Połącz” przenosi zapisane wartości formuł. Formatowanie zachowuje, gdy wszystkie źródła są skoroszytami XLSX lub XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co jest zachowywane, a&nbsp;co nie</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave na Windows i&nbsp;Maca</span></h2>
             </div>
           </div>

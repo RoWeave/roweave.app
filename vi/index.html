@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">Beta · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 và macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Tách</span></p>
             <h3><span data-i18n="splitTitle">Một trang tính → mỗi giá trị một tệp</span></h3>
             <p><span data-i18n="splitBody">Chọn một cột, ví dụ “Phòng ban”. RoWeave tạo mỗi phòng ban một sổ làm việc, giữ nguyên các hàng tiêu đề, độ rộng cột, định dạng số, màu nền và màu phông chữ. Chọn nhiều cột thì cột đầu tiên quyết định các thư mục con.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">Bạn cũng có thể lưu mỗi trang tính thành một tệp riêng hoặc dùng chế độ “Tách từng phần” cho sổ làm việc rất lớn. Trong RoWeave 0.14 cho Mac, tùy chọn “Giữ công thức” được bật mặc định ở chế độ “Theo giá trị của cột”. Các tệp mới có thể được nén ngay vào ZIP hoặc đặt mật khẩu: một mật khẩu chung cho tất cả hoặc mỗi tệp một mật khẩu riêng, kèm danh sách mật khẩu lưu trong một tệp riêng.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">Bạn cũng có thể lưu mỗi trang tính thành một tệp riêng hoặc dùng chế độ “Tách từng phần” cho sổ làm việc rất lớn. Trong chế độ “Theo giá trị của cột”, tùy chọn “Giữ công thức” được bật mặc định. Các tệp mới có thể được nén ngay vào ZIP hoặc đặt mật khẩu: một mật khẩu chung cho tất cả hoặc mỗi tệp một mật khẩu riêng, kèm danh sách mật khẩu lưu trong một tệp riêng.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="Tách theo cột thành tệp" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Có, ra tệp ngay, kèm xem trước</span></td>
                 <td data-label="Gộp tệp thành một" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Có, kèm kiểm tra tiêu đề</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Có (Apple Silicon)</span></td>
-                <td data-label="Yêu cầu và giới hạn" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Ứng dụng riêng cho Windows và Mac; không cần Excel, miễn phí trong bản beta 0.13</span></td>
+                <td data-label="Yêu cầu và giới hạn" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Ứng dụng riêng cho Windows và Mac; không cần Excel, miễn phí trong bản beta 0.15</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Bảo vệ trang tính và các ô có thể sửa</span></li>
                 <li><span data-i18n="keepExp2">Danh sách thả xuống và xác thực dữ liệu</span></li>
-                <li><span data-i18n="keepExp3">Định dạng có điều kiện (bản 0.14 cho Mac giữ màu nền của các quy tắc được hỗ trợ)</span></li>
+                <li><span data-i18n="keepExp3">Định dạng có điều kiện (giữ màu nền của các quy tắc được hỗ trợ)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Giữ công thức khi tách</span></h4>
-              <p><span data-i18n="formulasBody">Khi tách theo trang tính, bạn có thể giữ công thức được hỗ trợ chỉ tham chiếu trong trang tính đó. Khi tách theo giá trị của cột, RoWeave 0.14 cho Mac giữ lại các công thức được hỗ trợ chỉ tham chiếu đến hàng chứa công thức, hàng tiêu đề hoặc các hàng phía trên bảng, ví dụ =I4*J4. Với công thức tính tổng cả cột hoặc tham chiếu đến hàng trong tệp kết quả khác, trang tính hoặc sổ làm việc khác, vùng được đặt tên hay bảng Excel, RoWeave ghi giá trị đã lưu trong sổ làm việc nguồn. Công thức mảng và công thức dùng INDIRECT hoặc OFFSET cũng được xử lý như vậy. Ứng dụng hiển thị các giới hạn trước khi tách.</span></p>
+              <p><span data-i18n="formulasBody">Khi tách theo trang tính, bạn có thể giữ công thức được hỗ trợ chỉ tham chiếu trong trang tính đó. Khi tách theo giá trị của cột, RoWeave giữ lại các công thức được hỗ trợ chỉ tham chiếu đến hàng chứa công thức, hàng tiêu đề hoặc các hàng phía trên bảng, ví dụ =I4*J4, và tính lại các tổng cột được hỗ trợ cho từng tệp kết quả (giữ hàng “Tổng” ở cuối là tùy chọn). Với công thức tham chiếu đến hàng trong tệp kết quả khác, trang tính hoặc sổ làm việc khác, vùng được đặt tên hay bảng Excel, RoWeave ghi giá trị đã lưu trong sổ làm việc nguồn. Công thức mảng và công thức dùng INDIRECT hoặc OFFSET cũng được xử lý như vậy. Ứng dụng hiển thị các giới hạn trước khi tách.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Tệp cũ và tệp nhị phân khi Tách</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Định dạng và công thức có được giữ lại không?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Tách giữ phông chữ, màu nền, đường viền, độ rộng cột và định dạng số. Khi tách theo trang tính, bạn có thể giữ các công thức được hỗ trợ chỉ tham chiếu trong cùng một trang tính. Trong RoWeave 0.14 cho Mac, khi tách theo cột, bạn có thể giữ các công thức được hỗ trợ chỉ tham chiếu trong cùng một hàng. Với các công thức còn lại, Tách ghi giá trị đã lưu trong sổ làm việc nguồn. Ứng dụng hiển thị các giới hạn trước khi tách. Gộp ghi các giá trị đã lưu của công thức và giữ định dạng khi mọi nguồn đều là sổ làm việc XLSX hoặc XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Những gì được giữ và không được giữ</span></a></p>
+              <p><span data-i18n="faq3Body">Tách giữ phông chữ, màu nền, đường viền, độ rộng cột và định dạng số. Khi tách theo trang tính, bạn có thể giữ các công thức được hỗ trợ chỉ tham chiếu trong cùng một trang tính. Khi tách theo cột, các công thức được hỗ trợ trong cùng một hàng được giữ lại và tổng cột được tính lại cho từng tệp kết quả. Với các công thức còn lại, Tách ghi giá trị đã lưu trong sổ làm việc nguồn. Ứng dụng hiển thị các giới hạn trước khi tách. Gộp ghi các giá trị đã lưu của công thức và giữ định dạng khi mọi nguồn đều là sổ làm việc XLSX hoặc XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Những gì được giữ và không được giữ</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave cho Windows và Mac</span></h2>
             </div>
           </div>

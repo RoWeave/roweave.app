@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span>
+            <span data-i18n="downloadStatus">Beta · 0.15</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 and macOS 12.3+</span>
           </p>
@@ -180,7 +180,7 @@
             <p class="entry-index"><span data-i18n="splitLabel">Split</span></p>
             <h3><span data-i18n="splitTitle">Split an Excel file into multiple files by column</span></h3>
             <p><span data-i18n="splitBody">Choose a column such as “Department”. RoWeave creates one workbook per department, keeping the header rows, column widths, number formats, and fill and font colors. Pick several columns and the first one sets the subfolders.</span></p>
-            <p class="entry-secondary"><span data-i18n="splitDetail">You can also save each sheet as a separate file or use “Split in parts” for very large workbooks. In RoWeave 0.14 for Mac, “Keep formulas” is on by default in “By column values” mode. The new files can go straight into a ZIP or get passwords: one for all or a different one for each, with the list saved to a separate file.</span></p>
+            <p class="entry-secondary"><span data-i18n="splitDetail">You can also save each sheet as a separate file or use “Split in parts” for very large workbooks. “Keep formulas” is on by default in “By column values” mode. The new files can go straight into a ZIP or get passwords: one for all or a different one for each, with the list saved to a separate file.</span></p>
           </article>
 
           <article class="feature-entry" id="mode-collect">
@@ -332,7 +332,7 @@
                 <td data-label="Split by column into files" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Yes, straight to files with a preview</span></td>
                 <td data-label="Merge files into one" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Yes, with a header check</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Yes (Apple Silicon)</span></td>
-                <td data-label="What it takes and limits" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">A standalone app for Windows and Mac; no Excel needed, free in the 0.13 beta</span></td>
+                <td data-label="What it takes and limits" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">A standalone app for Windows and Mac; no Excel needed, free in the 0.15 beta</span></td>
               </tr>
             </tbody>
           </table>
@@ -364,7 +364,7 @@
               <ul class="spec-list">
                 <li><span data-i18n="keepExp1">Sheet protection and editable cells</span></li>
                 <li><span data-i18n="keepExp2">Dropdowns and data validation</span></li>
-                <li><span data-i18n="keepExp3">Conditional formatting (0.14 for Mac keeps fill colors from supported rules)</span></li>
+                <li><span data-i18n="keepExp3">Conditional formatting (keeps fill colors from supported rules)</span></li>
               </ul>
             </div>
 
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Formulas when splitting</span></h4>
-              <p><span data-i18n="formulasBody">When splitting by sheet, you can keep supported formulas that refer only to their own sheet. When splitting by column values, RoWeave 0.14 for Mac keeps supported formulas that read only their own row, the header row or rows above the table, such as =SUM(I4:N4). For whole-column totals and formulas that refer to rows in other output files, other sheets or workbooks, named ranges or Excel tables, RoWeave copies the values saved in the source workbook. The same applies to array formulas and formulas using INDIRECT or OFFSET. RoWeave shows the limits before you run the split.</span></p>
+              <p><span data-i18n="formulasBody">When splitting by sheet, you can keep supported formulas that refer only to their own sheet. When splitting by column values, RoWeave keeps supported formulas that read only their own row, the header row or rows above the table, such as =SUM(I4:N4), and recalculates supported column totals for each output file (carrying a bottom “Total” row is optional). For formulas that refer to rows in other output files, other sheets or workbooks, named ranges or Excel tables, RoWeave copies the values saved in the source workbook. The same applies to array formulas and formulas using INDIRECT or OFFSET. RoWeave shows the limits before you run the split.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Legacy and binary files in Split</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Will formatting and formulas be kept?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Split keeps fonts, fills, borders, column widths and number formats. Splitting by sheet can keep supported formulas that refer only to their own sheet. In RoWeave 0.14 for Mac, splitting by column can keep supported formulas that refer only to their own row. For other formulas, Split uses the values saved in the source workbook. RoWeave shows the limits before you run the split. Combine writes the saved values of formulas and keeps formatting when all sources are XLSX or XLSM workbooks.</span> <a href="#keep"><span data-i18n="faq3Link">What’s kept and what isn’t</span></a></p>
+              <p><span data-i18n="faq3Body">Split keeps fonts, fills, borders, column widths and number formats. Splitting by sheet can keep supported formulas that refer only to their own sheet. Splitting by column keeps supported row formulas and recalculates column totals for each output file. For other formulas, Split uses the values saved in the source workbook. RoWeave shows the limits before you run the split. Combine writes the saved values of formulas and keeps formatting when all sources are XLSX or XLSM workbooks.</span> <a href="#keep"><span data-i18n="faq3Link">What’s kept and what isn’t</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · Mac 0.14 · Windows 0.13</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave for Windows and Mac</span></h2>
             </div>
           </div>
