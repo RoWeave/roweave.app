@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Бета · 0.15</span>
+            <span data-i18n="downloadStatus">Бета · 0.17.3</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 и&nbsp;macOS&nbsp;12.3+</span>
           </p>
@@ -332,7 +332,7 @@
                 <td data-label="Разделить по&nbsp;столбцу на&nbsp;файлы" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Да, сразу в&nbsp;файлы с&nbsp;предпросмотром</span></td>
                 <td data-label="Собрать файлы в&nbsp;один" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Да, со&nbsp;сверкой заголовков</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Да (Apple Silicon)</span></td>
-                <td data-label="Что нужно и&nbsp;ограничения" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Отдельная программа для&nbsp;Windows и&nbsp;Mac; Excel не&nbsp;нужен, бесплатно в&nbsp;бете 0.15</span></td>
+                <td data-label="Что нужно и&nbsp;ограничения" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Отдельная программа для&nbsp;Windows и&nbsp;Mac; Excel не&nbsp;нужен, бесплатно в&nbsp;бете 0.17.3</span></td>
               </tr>
             </tbody>
           </table>
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Формулы при разделении</span></h4>
-              <p><span data-i18n="formulasBody">В&nbsp;режиме «Каждый лист&nbsp;— отдельный файл» можно сохранить поддерживаемые формулы, которые ссылаются только на&nbsp;свой лист. При разделении по&nbsp;столбцу продолжают работать поддерживаемые формулы, которые читают только свою строку, заголовок или строки над&nbsp;таблицей, например =СУММ(I4:N4), а&nbsp;итоги по&nbsp;столбцу пересчитываются по&nbsp;строкам каждого файла (перенос нижней строки «Итого»&nbsp;— по&nbsp;выбору). Для формул массива, формул с&nbsp;ДВССЫЛ или СМЕЩ и&nbsp;формул со&nbsp;ссылками на&nbsp;строки в&nbsp;других файлах результата, на&nbsp;другие листы или книги, на&nbsp;именованные диапазоны или умные таблицы RoWeave переносит значения, сохраненные в&nbsp;исходной книге. Ограничения видны до&nbsp;запуска.</span></p>
+              <p><span data-i18n="formulasBody">Чтобы пересчитать поддерживаемые формулы СУММЕСЛИ и СУММЕСЛИМН по строкам каждого файла, включите «Считать итоги внутри файла». В&nbsp;режиме «Каждый лист&nbsp;— отдельный файл» можно сохранить поддерживаемые формулы, которые ссылаются только на&nbsp;свой лист. При разделении по&nbsp;столбцу продолжают работать поддерживаемые формулы, которые читают только свою строку, заголовок или строки над&nbsp;таблицей, например =СУММ(I4:N4), а&nbsp;итоги по&nbsp;столбцу пересчитываются по&nbsp;строкам каждого файла (перенос нижней строки «Итого»&nbsp;— по&nbsp;выбору). Для формул массива, формул с&nbsp;ДВССЫЛ или СМЕЩ и&nbsp;формул со&nbsp;ссылками на&nbsp;строки в&nbsp;других файлах результата, на&nbsp;другие листы или книги, на&nbsp;именованные диапазоны или умные таблицы RoWeave переносит значения, сохраненные в&nbsp;исходной книге. Ограничения видны до&nbsp;запуска.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Старые и&nbsp;двоичные файлы в&nbsp;Разделителе</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Сохранятся ли оформление и&nbsp;формулы?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Разделитель переносит шрифты, заливку, рамки, ширину столбцов и&nbsp;форматы чисел. При разделении по&nbsp;листам можно сохранить поддерживаемые формулы со&nbsp;ссылками только на&nbsp;свой лист. При разделении по&nbsp;столбцу сохраняются поддерживаемые формулы своей строки, а&nbsp;итоги по&nbsp;столбцу пересчитываются для каждого файла. Для остальных формул Разделитель берет значения из&nbsp;исходной книги. Ограничения видны до&nbsp;запуска. Собиратель переносит сохраненные значения формул. Если все источники&nbsp;— книги XLSX или XLSM, он также переносит оформление.</span> <a href="#keep"><span data-i18n="faq3Link">Что сохраняется, а&nbsp;что нет</span></a></p>
+              <p><span data-i18n="faq3Body">Разделитель переносит шрифты, заливку, рамки, ширину столбцов и&nbsp;форматы чисел. При разделении по&nbsp;листам можно сохранить поддерживаемые формулы со&nbsp;ссылками только на&nbsp;свой лист. При разделении по&nbsp;столбцу сохраняются поддерживаемые формулы своей строки, а&nbsp;итоги по&nbsp;столбцу пересчитываются для каждого файла. Для остальных формул Разделитель берет значения из&nbsp;исходной книги. Ограничения видны до&nbsp;запуска. Собиратель может сохранить поддерживаемые формулы, если они ссылаются только на перенесённые ячейки той же книги. Для остальных он берёт сохранённые значения. Если все источники — книги XLSX или XLSM, сохраняется и оформление.</span> <a href="#keep"><span data-i18n="faq3Link">Что сохраняется, а&nbsp;что нет</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Бета · 0.15</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Бета · 0.17.3</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave для&nbsp;Windows и&nbsp;Mac</span></h2>
             </div>
           </div>

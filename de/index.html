@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · 0.15</span>
+            <span data-i18n="downloadStatus">Beta · 0.17.3</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 und macOS 12.3+</span>
           </p>
@@ -332,7 +332,7 @@
                 <td data-label="Nach Spalte in Dateien aufteilen" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Ja, direkt in Dateien, mit Vorschau</span></td>
                 <td data-label="Dateien zu einer zusammenführen" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Ja, mit Abgleich der Kopfzeilen</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Ja (Apple Silicon)</span></td>
-                <td data-label="Voraussetzungen und Grenzen" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Eigenständige App für Windows und Mac; kein Excel nötig, kostenlos in der Beta 0.15</span></td>
+                <td data-label="Voraussetzungen und Grenzen" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Eigenständige App für Windows und Mac; kein Excel nötig, kostenlos in der Beta 0.17.3</span></td>
               </tr>
             </tbody>
           </table>
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Formeln beim Aufteilen</span></h4>
-              <p><span data-i18n="formulasBody">Beim Aufteilen nach Blättern lassen sich unterstützte Formeln beibehalten, die sich nur auf das eigene Blatt beziehen. Beim Aufteilen nach Spaltenwerten bleiben unterstützte Formeln funktionsfähig, die nur auf die eigene Zeile, die Kopfzeile oder Zeilen oberhalb der Tabelle zugreifen, etwa =I4*J4, und unterstützte Spaltensummen werden für jede Ergebnisdatei neu berechnet (die untere Summenzeile wird auf Wunsch übernommen). Bei Formeln mit Bezügen auf Zeilen in anderen Ergebnisdateien, andere Blätter oder Arbeitsmappen, benannte Bereiche oder Excel-Tabellen übernimmt RoWeave die in der Quelldatei gespeicherten Werte. Das gilt auch für Matrixformeln und Formeln mit INDIREKT oder VERSCHIEBEN. Die App zeigt die Einschränkungen vor dem Start an.</span></p>
+              <p><span data-i18n="formulasBody">Unterstützte SUMMEWENN- und SUMMEWENNS-Formeln lassen sich für jede Datei einzeln neu berechnen. Beim Aufteilen nach Blättern lassen sich unterstützte Formeln beibehalten, die sich nur auf das eigene Blatt beziehen. Beim Aufteilen nach Spaltenwerten bleiben unterstützte Formeln funktionsfähig, die nur auf die eigene Zeile, die Kopfzeile oder Zeilen oberhalb der Tabelle zugreifen, etwa =I4*J4, und unterstützte Spaltensummen werden für jede Ergebnisdatei neu berechnet (die untere Summenzeile wird auf Wunsch übernommen). Bei Formeln mit Bezügen auf Zeilen in anderen Ergebnisdateien, andere Blätter oder Arbeitsmappen, benannte Bereiche oder Excel-Tabellen übernimmt RoWeave die in der Quelldatei gespeicherten Werte. Das gilt auch für Matrixformeln und Formeln mit INDIREKT oder VERSCHIEBEN. Die App zeigt die Einschränkungen vor dem Start an.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Alte und binäre Dateien beim Aufteilen</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Bleiben Formatierung und Formeln erhalten?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Beim Aufteilen bleiben Schriftarten, Füllfarben, Rahmen, Spaltenbreiten und Zahlenformate erhalten. Beim Aufteilen nach Blättern bleiben unterstützte Formeln mit Bezügen nur innerhalb des eigenen Blatts erhalten. Beim Aufteilen nach Spaltenwerten bleiben unterstützte Zeilenformeln erhalten und Spaltensummen werden für jede Ergebnisdatei neu berechnet. Bei anderen Formeln übernimmt die App die in der Quelldatei gespeicherten Werte. Die Einschränkungen siehst du vor dem Start. Beim Kombinieren werden die gespeicherten Werte der Formeln übernommen. Die Formatierung bleibt erhalten, wenn alle Quellen XLSX- oder XLSM-Arbeitsmappen sind.</span> <a href="#keep"><span data-i18n="faq3Link">Was übernommen wird und was nicht</span></a></p>
+              <p><span data-i18n="faq3Body">Beim Aufteilen bleiben Schriftarten, Füllfarben, Rahmen, Spaltenbreiten und Zahlenformate erhalten. Beim Aufteilen nach Blättern bleiben unterstützte Formeln mit Bezügen nur innerhalb des eigenen Blatts erhalten. Beim Aufteilen nach Spaltenwerten bleiben unterstützte Zeilenformeln erhalten und Spaltensummen werden für jede Ergebnisdatei neu berechnet. Bei anderen Formeln übernimmt die App die in der Quelldatei gespeicherten Werte. Die Einschränkungen siehst du vor dem Start. Beim Kombinieren können unterstützte Formeln erhalten bleiben, die nur auf übernommene Zellen derselben Arbeitsmappe verweisen. Für die übrigen gelten die gespeicherten Werte. Die Formatierung bleibt erhalten, wenn alle Quellen XLSX- oder XLSM-Dateien sind.</span> <a href="#keep"><span data-i18n="faq3Link">Was übernommen wird und was nicht</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.17.3</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave für Windows und Mac</span></h2>
             </div>
           </div>

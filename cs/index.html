@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · 0.15</span>
+            <span data-i18n="downloadStatus">Beta · 0.17.3</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 a&nbsp;macOS 12.3+</span>
           </p>
@@ -332,7 +332,7 @@
                 <td data-label="Rozdělit podle sloupce do&nbsp;souborů" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Ano, rovnou do&nbsp;souborů s&nbsp;náhledem</span></td>
                 <td data-label="Sloučit soubory do&nbsp;jednoho" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Ano, s&nbsp;kontrolou záhlaví</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Ano (Apple Silicon)</span></td>
-                <td data-label="Požadavky a&nbsp;omezení" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Samostatná aplikace pro Windows a&nbsp;Mac; Excel není potřeba, zdarma v&nbsp;betaverzi 0.15</span></td>
+                <td data-label="Požadavky a&nbsp;omezení" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Samostatná aplikace pro Windows a&nbsp;Mac; Excel není potřeba, zdarma v&nbsp;betaverzi 0.17.3</span></td>
               </tr>
             </tbody>
           </table>
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Vzorce při rozdělování</span></h4>
-              <p><span data-i18n="formulasBody">Při rozdělování podle listů můžete zachovat podporované vzorce, které odkazují jen na svůj list. Při rozdělování podle hodnot sloupce RoWeave zachová podporované vzorce, které odkazují jen na vlastní řádek, řádek záhlaví nebo řádky nad tabulkou, například =I4*J4, a&nbsp;přepočítá podporované součty sloupců pro každý výstupní soubor (přenos spodního řádku „Celkem“ je volitelný). U&nbsp;vzorců s&nbsp;odkazy na řádky v&nbsp;jiných výstupních souborech, jiné listy či sešity, pojmenované oblasti nebo excelové tabulky přenese RoWeave hodnoty uložené ve zdrojovém sešitu. Totéž platí pro maticové vzorce a&nbsp;vzorce s&nbsp;funkcí NEPŘÍMÝ.ODKAZ nebo POSUN. Omezení program ukáže před rozdělením.</span></p>
+              <p><span data-i18n="formulasBody">U podporovaných vzorců SUMIF a SUMIFS můžete zapnout přepočet pro každý soubor zvlášť. Při rozdělování podle listů můžete zachovat podporované vzorce, které odkazují jen na svůj list. Při rozdělování podle hodnot sloupce RoWeave zachová podporované vzorce, které odkazují jen na vlastní řádek, řádek záhlaví nebo řádky nad tabulkou, například =I4*J4, a&nbsp;přepočítá podporované součty sloupců pro každý výstupní soubor (přenos spodního řádku „Celkem“ je volitelný). U&nbsp;vzorců s&nbsp;odkazy na řádky v&nbsp;jiných výstupních souborech, jiné listy či sešity, pojmenované oblasti nebo excelové tabulky přenese RoWeave hodnoty uložené ve zdrojovém sešitu. Totéž platí pro maticové vzorce a&nbsp;vzorce s&nbsp;funkcí NEPŘÍMÝ.ODKAZ nebo POSUN. Omezení program ukáže před rozdělením.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Starší a&nbsp;binární soubory ve&nbsp;funkci Rozdělit</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Zachová se formátování a&nbsp;vzorce?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Rozdělit zachová písma, výplně, ohraničení, šířky sloupců a&nbsp;formáty čísel. Při rozdělování podle listů lze zachovat podporované vzorce, které odkazují jen na svůj list. Při rozdělování podle sloupce se zachovají podporované vzorce v&nbsp;rámci vlastního řádku a&nbsp;součty sloupců se přepočítají pro každý výstupní soubor. U&nbsp;ostatních vzorců se přenesou hodnoty ze zdrojového sešitu. Omezení program ukáže před rozdělením. Sloučit přenese uložené hodnoty vzorců. Formátování zachová, pokud jsou všechny zdroje sešity XLSX nebo XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co se zachová a&nbsp;co ne</span></a></p>
+              <p><span data-i18n="faq3Body">Rozdělit zachová písma, výplně, ohraničení, šířky sloupců a&nbsp;formáty čísel. Při rozdělování podle listů lze zachovat podporované vzorce, které odkazují jen na svůj list. Při rozdělování podle sloupce se zachovají podporované vzorce v&nbsp;rámci vlastního řádku a&nbsp;součty sloupců se přepočítají pro každý výstupní soubor. U&nbsp;ostatních vzorců se přenesou hodnoty ze zdrojového sešitu. Omezení program ukáže před rozdělením. Při slučování lze zachovat podporované vzorce, které odkazují jen na přenesené buňky téhož sešitu. U ostatních se použijí uložené hodnoty. Formátování se zachová, pokud jsou všechny zdroje ve formátu XLSX nebo XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Co se zachová a&nbsp;co ne</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.17.3</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave pro Windows a&nbsp;Mac</span></h2>
             </div>
           </div>

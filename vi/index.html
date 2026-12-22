@@ -86,7 +86,7 @@
       <div class="container hero-inner">
         <div class="hero-head">
           <p class="hero-kicker">
-            <span data-i18n="downloadStatus">Beta · 0.15</span>
+            <span data-i18n="downloadStatus">Beta · 0.17.3</span>
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span data-i18n="heroPlatforms">Windows 10/11 và macOS 12.3+</span>
           </p>
@@ -332,7 +332,7 @@
                 <td data-label="Tách theo cột thành tệp" data-i18n-data-label="compareColSplit"><span data-i18n="compareRoweaveSplit">Có, ra tệp ngay, kèm xem trước</span></td>
                 <td data-label="Gộp tệp thành một" data-i18n-data-label="compareColMerge"><span data-i18n="compareRoweaveMerge">Có, kèm kiểm tra tiêu đề</span></td>
                 <td data-label="Mac" data-i18n-data-label="compareColMac"><span data-i18n="compareRoweaveMac">Có (Apple Silicon)</span></td>
-                <td data-label="Yêu cầu và giới hạn" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Ứng dụng riêng cho Windows và Mac; không cần Excel, miễn phí trong bản beta 0.15</span></td>
+                <td data-label="Yêu cầu và giới hạn" data-i18n-data-label="compareColNeeds"><span data-i18n="compareRoweaveNeeds">Ứng dụng riêng cho Windows và Mac; không cần Excel, miễn phí trong bản beta 0.17.3</span></td>
               </tr>
             </tbody>
           </table>
@@ -380,7 +380,7 @@
           <div class="spec-notes">
             <div class="spec-note">
               <h4><span data-i18n="formulasTitle">Giữ công thức khi tách</span></h4>
-              <p><span data-i18n="formulasBody">Khi tách theo trang tính, bạn có thể giữ công thức được hỗ trợ chỉ tham chiếu trong trang tính đó. Khi tách theo giá trị của cột, RoWeave giữ lại các công thức được hỗ trợ chỉ tham chiếu đến hàng chứa công thức, hàng tiêu đề hoặc các hàng phía trên bảng, ví dụ =I4*J4, và tính lại các tổng cột được hỗ trợ cho từng tệp kết quả (giữ hàng “Tổng” ở cuối là tùy chọn). Với công thức tham chiếu đến hàng trong tệp kết quả khác, trang tính hoặc sổ làm việc khác, vùng được đặt tên hay bảng Excel, RoWeave ghi giá trị đã lưu trong sổ làm việc nguồn. Công thức mảng và công thức dùng INDIRECT hoặc OFFSET cũng được xử lý như vậy. Ứng dụng hiển thị các giới hạn trước khi tách.</span></p>
+              <p><span data-i18n="formulasBody">Bạn có thể tính lại các công thức SUMIF và SUMIFS được hỗ trợ cho từng tệp riêng biệt. Khi tách theo trang tính, bạn có thể giữ công thức được hỗ trợ chỉ tham chiếu trong trang tính đó. Khi tách theo giá trị của cột, RoWeave giữ lại các công thức được hỗ trợ chỉ tham chiếu đến hàng chứa công thức, hàng tiêu đề hoặc các hàng phía trên bảng, ví dụ =I4*J4, và tính lại các tổng cột được hỗ trợ cho từng tệp kết quả (giữ hàng “Tổng” ở cuối là tùy chọn). Với công thức tham chiếu đến hàng trong tệp kết quả khác, trang tính hoặc sổ làm việc khác, vùng được đặt tên hay bảng Excel, RoWeave ghi giá trị đã lưu trong sổ làm việc nguồn. Công thức mảng và công thức dùng INDIRECT hoặc OFFSET cũng được xử lý như vậy. Ứng dụng hiển thị các giới hạn trước khi tách.</span></p>
             </div>
             <div class="spec-note">
               <h4><span data-i18n="formatsSplitTitle">Tệp cũ và tệp nhị phân khi Tách</span></h4>
@@ -441,7 +441,7 @@
           <details>
             <summary><span data-i18n="faq3">Định dạng và công thức có được giữ lại không?</span><span class="faq-mark" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
-              <p><span data-i18n="faq3Body">Tách giữ phông chữ, màu nền, đường viền, độ rộng cột và định dạng số. Khi tách theo trang tính, bạn có thể giữ các công thức được hỗ trợ chỉ tham chiếu trong cùng một trang tính. Khi tách theo cột, các công thức được hỗ trợ trong cùng một hàng được giữ lại và tổng cột được tính lại cho từng tệp kết quả. Với các công thức còn lại, Tách ghi giá trị đã lưu trong sổ làm việc nguồn. Ứng dụng hiển thị các giới hạn trước khi tách. Gộp ghi các giá trị đã lưu của công thức và giữ định dạng khi mọi nguồn đều là sổ làm việc XLSX hoặc XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Những gì được giữ và không được giữ</span></a></p>
+              <p><span data-i18n="faq3Body">Tách giữ phông chữ, màu nền, đường viền, độ rộng cột và định dạng số. Khi tách theo trang tính, bạn có thể giữ các công thức được hỗ trợ chỉ tham chiếu trong cùng một trang tính. Khi tách theo cột, các công thức được hỗ trợ trong cùng một hàng được giữ lại và tổng cột được tính lại cho từng tệp kết quả. Với các công thức còn lại, Tách ghi giá trị đã lưu trong sổ làm việc nguồn. Ứng dụng hiển thị các giới hạn trước khi tách. Khi gộp, ứng dụng có thể giữ các công thức được hỗ trợ nếu chúng chỉ tham chiếu đến các ô đã sao chép từ cùng một sổ làm việc. Các công thức khác dùng giá trị đã lưu. Định dạng được giữ lại khi tất cả tệp nguồn đều là XLSX hoặc XLSM.</span> <a href="#keep"><span data-i18n="faq3Link">Những gì được giữ và không được giữ</span></a></p>
             </div>
           </details>
           <details>
@@ -481,7 +481,7 @@
           <div class="download-header">
             <img src="../assets/roweave-icon-160.webp" alt="" width="56" height="56" loading="lazy">
             <div>
-              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.15</span></p>
+              <p class="download-kicker"><span data-i18n="downloadStatus">Beta · 0.17.3</span></p>
               <h2 id="download-title"><span data-i18n="downloadTitle">RoWeave cho Windows và Mac</span></h2>
             </div>
           </div>
